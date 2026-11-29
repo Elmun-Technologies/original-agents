@@ -58,7 +58,7 @@ export function LoginPage({ lang, next }: { lang: Lang; next: string }) {
         </div>
       </section>
       <aside className="d-only" style={{ flex: '1 1 560px', position: 'relative', minHeight: '600px' }}>
-        <img className="ph" src="/img/face-glow.jpg" alt="" style={{ position: 'absolute', inset: 0, objectPosition: '50% 30%' }} />
+        <img className="ph" src="/img/p-login.jpg" alt="" style={{ position: 'absolute', inset: 0, objectPosition: '50% 30%' }} />
         <div className="glass" style={{ position: 'absolute', left: '32px', right: '32px', bottom: '32px', padding: '24px', borderRadius: '24px', display: 'flex', flexDirection: 'column', gap: '10px' }}>
           <b className="h" style={{ fontSize: '22px' }}>{tr('Kirganingizda')}</b>
           <span style={{ display: 'flex', gap: '10px', fontSize: '15px' }}>{TICK} {tr('Buyurtmalar va kuzatish bir joyda')}</span>
