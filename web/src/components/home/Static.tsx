@@ -94,27 +94,27 @@ export function Segments({ tr, L }: P) {
   <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '12px'}}>
     
       <Link href={L("/kim-uchun/18-25")} className="card zoom" style={{aspectRatio: '4/5', textDecoration: 'none', background: '#F2D6D0'}}>
-        <img loading="lazy" decoding="async" className="ph" src="/img/face-serum.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '45% 30%'}} />
+        <img loading="lazy" decoding="async" className="ph" src="/img/seg-18-25.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 25%'}} />
         <span className="glass" style={{position: 'absolute', left: '10px', right: '10px', bottom: '10px', borderRadius: '14px', padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '2px'}}><b style={{font: "600 17px 'Inter Tight', sans-serif"}}>{tr("18–25 yosh")}</b><span className="muted" style={{fontSize: '12px'}}>{tr("Toshma, yogʻ, birinchi rutina")}</span></span>
       </Link>
     
       <Link href={L("/kim-uchun/25-35")} className="card zoom" style={{aspectRatio: '4/5', textDecoration: 'none', background: '#F2D6D0'}}>
-        <img loading="lazy" decoding="async" className="ph" src="/img/woman-cream.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 30%'}} />
+        <img loading="lazy" decoding="async" className="ph" src="/img/seg-25-35.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '45% 30%'}} />
         <span className="glass" style={{position: 'absolute', left: '10px', right: '10px', bottom: '10px', borderRadius: '14px', padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '2px'}}><b style={{font: "600 17px 'Inter Tight', sans-serif"}}>{tr("Ayollar 25–35")}</b><span className="muted" style={{fontSize: '12px'}}>{tr("Namlik va nur")}</span></span>
       </Link>
     
       <Link href={L("/kim-uchun/35")} className="card zoom" style={{aspectRatio: '4/5', textDecoration: 'none', background: '#F2D6D0'}}>
-        <img loading="lazy" decoding="async" className="ph" src="/img/mature-2.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 30%'}} />
+        <img loading="lazy" decoding="async" className="ph" src="/img/seg-35.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 25%'}} />
         <span className="glass" style={{position: 'absolute', left: '10px', right: '10px', bottom: '10px', borderRadius: '14px', padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '2px'}}><b style={{font: "600 17px 'Inter Tight', sans-serif"}}>{tr("35+ yosh")}</b><span className="muted" style={{fontSize: '12px'}}>{tr("Elastiklik, pigment")}</span></span>
       </Link>
     
       <Link href={L("/kim-uchun/erkaklar")} className="card zoom" style={{aspectRatio: '4/5', textDecoration: 'none', background: '#F2D6D0'}}>
-        <img loading="lazy" decoding="async" className="ph" src="/img/men-mirror.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 35%'}} />
+        <img loading="lazy" decoding="async" className="ph" src="/img/seg-men.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 30%'}} />
         <span className="glass" style={{position: 'absolute', left: '10px', right: '10px', bottom: '10px', borderRadius: '14px', padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '2px'}}><b style={{font: "600 17px 'Inter Tight', sans-serif"}}>{tr("Erkaklar")}</b><span className="muted" style={{fontSize: '12px'}}>{tr("3 qadam, 3 daqiqa")}</span></span>
       </Link>
     
       <Link href={L("/kim-uchun/onalar")} className="card zoom" style={{aspectRatio: '4/5', textDecoration: 'none', background: '#F2D6D0'}}>
-        <img loading="lazy" decoding="async" className="ph" src="/img/mom.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 35%'}} />
+        <img loading="lazy" decoding="async" className="ph" src="/img/seg-mom.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 30%'}} />
         <span className="glass" style={{position: 'absolute', left: '10px', right: '10px', bottom: '10px', borderRadius: '14px', padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '2px'}}><b style={{font: "600 17px 'Inter Tight', sans-serif"}}>{tr("Boʻlajak onalar")}</b><span className="muted" style={{fontSize: '12px'}}>{tr("Retinolsiz, ehtiyotkor")}</span></span>
       </Link>
     
