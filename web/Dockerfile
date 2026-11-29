@@ -23,9 +23,10 @@ RUN addgroup --system --gid 1001 nodejs && adduser --system --uid 1001 nextjs
 COPY --from=builder /app/public ./public
 COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
 COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
-# uploads (Payload media) live on a volume mounted here
-RUN mkdir -p media .next/cache && chown -R nextjs:nodejs media .next
-USER nextjs
+# uploads (Payload media) live on a volume mounted here. An older volume can hold root-owned files, which the
+# app then cannot replace or delete (admin uploads fail with «error deleting file»). So the container starts as
+# root only to hand the volume to the app user, then runs the server as nextjs.
+RUN apk add --no-cache su-exec && mkdir -p media .next/cache && chown -R nextjs:nodejs media .next
 EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=5s --start-period=60s --retries=3 CMD wget -q -O /dev/null http://127.0.0.1:3000/robots.txt || exit 1
-CMD ["node", "server.js"]
+CMD ["sh", "-c", "chown -R nextjs:nodejs /app/media /app/.next/cache 2>/dev/null; exec su-exec nextjs node server.js"]

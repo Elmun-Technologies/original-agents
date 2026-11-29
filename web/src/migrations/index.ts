@@ -1,3 +1,4 @@
+import * as migration_20261129_114500_faces_retry from './20261129_114500_faces_retry';
 import * as migration_20261129_112000_faces_suffix from './20261129_112000_faces_suffix';
 import * as migration_20261129_010000_soft_hero from './20261129_010000_soft_hero';
 import * as migration_20261129_000000_new_faces from './20261129_000000_new_faces';
@@ -53,5 +54,10 @@ export const migrations = [
     up: migration_20261129_112000_faces_suffix.up,
     down: migration_20261129_112000_faces_suffix.down,
     name: '20261129_112000_faces_suffix'
+  },
+  {
+    up: migration_20261129_114500_faces_retry.up,
+    down: migration_20261129_114500_faces_retry.down,
+    name: '20261129_114500_faces_retry'
   },
 ];
