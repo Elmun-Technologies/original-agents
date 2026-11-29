@@ -99,7 +99,7 @@ export function Segments({ tr, L }: P) {
       </Link>
     
       <Link href={L("/kim-uchun/25-35")} className="card zoom" style={{aspectRatio: '4/5', textDecoration: 'none', background: '#F2D6D0'}}>
-        <img loading="lazy" decoding="async" className="ph" src="/img/seg-25-35.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '45% 30%'}} />
+        <img loading="lazy" decoding="async" className="ph" src="/img/seg-25-35.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 25%'}} />
         <span className="glass" style={{position: 'absolute', left: '10px', right: '10px', bottom: '10px', borderRadius: '14px', padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '2px'}}><b style={{font: "600 17px 'Inter Tight', sans-serif"}}>{tr("Ayollar 25–35")}</b><span className="muted" style={{fontSize: '12px'}}>{tr("Namlik va nur")}</span></span>
       </Link>
     
@@ -114,7 +114,7 @@ export function Segments({ tr, L }: P) {
       </Link>
     
       <Link href={L("/kim-uchun/onalar")} className="card zoom" style={{aspectRatio: '4/5', textDecoration: 'none', background: '#F2D6D0'}}>
-        <img loading="lazy" decoding="async" className="ph" src="/img/seg-mom.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 30%'}} />
+        <img loading="lazy" decoding="async" className="ph" src="/img/seg-mom.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 20%'}} />
         <span className="glass" style={{position: 'absolute', left: '10px', right: '10px', bottom: '10px', borderRadius: '14px', padding: '12px 14px', display: 'flex', flexDirection: 'column', gap: '2px'}}><b style={{font: "600 17px 'Inter Tight', sans-serif"}}>{tr("Boʻlajak onalar")}</b><span className="muted" style={{fontSize: '12px'}}>{tr("Retinolsiz, ehtiyotkor")}</span></span>
       </Link>
     
