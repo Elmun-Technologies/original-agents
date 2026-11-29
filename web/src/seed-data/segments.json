@@ -2,7 +2,7 @@
  {
   "t": "Erkaklar",
   "tag": "3 qadam · 3 daqiqa",
-  "img": "men-mirror.jpg",
+  "img": "seg-men.jpg",
   "pos": "50% 35%",
   "alt": "Oyna oldida serum surayotgan erkak",
   "h1": "Ortiqcha gapsiz: 3 ta vosita, ertalab 3 daqiqa",
@@ -56,7 +56,7 @@
  {
   "t": "18–25 yosh",
   "tag": "Birinchi rutina",
-  "img": "face-serum.jpg",
+  "img": "seg-18-25.jpg",
   "pos": "45% 30%",
   "alt": "Serum ushlagan jilmaygan qiz",
   "h1": "Birinchi koreys rutinangiz — byudjetga mos",
@@ -110,7 +110,7 @@
  {
   "t": "Ayollar 25–35",
   "tag": "Eng mashhur",
-  "img": "woman-cream.jpg",
+  "img": "seg-25-35.jpg",
   "pos": "50% 30%",
   "alt": "Jilmayib turgan ayol",
   "h1": "Namlik, nur va birinchi ajinlarning oldini olish",
@@ -164,7 +164,7 @@
  {
   "t": "35+ yosh",
   "tag": "Yetuk teri",
-  "img": "mature-2.jpg",
+  "img": "seg-35.jpg",
   "pos": "50% 30%",
   "alt": "Tabiiy terili jilmaygan ayol",
   "h1": "Elastiklik va yumshoqlik — ortiqcha vaʼdalarsiz",
@@ -218,7 +218,7 @@
  {
   "t": "Boʻlajak onalar",
   "tag": "Ehtiyotkor tanlov",
-  "img": "mom.jpg",
+  "img": "seg-mom.jpg",
   "pos": "50% 35%",
   "alt": "Homilador ayol",
   "h1": "Homiladorlik va emizish davrida — yumshoq parvarish",
