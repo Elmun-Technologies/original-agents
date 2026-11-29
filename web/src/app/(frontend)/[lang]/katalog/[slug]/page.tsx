@@ -17,6 +17,20 @@ export const dynamic = 'force-dynamic'
 
 type Props = { params: Promise<{ lang: string; slug: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> }
 
+// AI-card on each category page: its own photo and its own line
+const PROMO: Record<string, [string, string, string]> = {
+  'yuz-parvarishi': ['cat-yuz-parvarishi', 'Parvarish uzoq roʻyxat emas. Teringizga kerak 3 qadamni 1 daqiqada aytib beraman.', '40% 25%'],
+  serum: ['cat-serum', 'Serumlar koʻp, teringiz bitta. Qaysi biri sizniki — 1 daqiqada aytib beraman.', '50% 25%'],
+  essensiya: ['cat-essensiya', 'Essensiya — parvarishning yashirin qadami. Sizga keraklisini 1 daqiqada topamiz.', '50% 25%'],
+  toner: ['cat-toner', 'Toner yoki pad? Teringiz turiga qarab 1 daqiqada aytib beraman.', '50% 25%'],
+  spf: ['cat-spf', 'Quyosh har kuni bor. Teringizga yengil, iz qoldirmaydigan SPF ni birga tanlaymiz.', '50% 25%'],
+  krem: ['cat-krem', 'Krem teringizni yopib turadi. Qaysi biri sizga mos — 1 daqiqada aytib beraman.', '55% 25%'],
+  tozalash: ['cat-tozalash', 'Toza teri — hamma narsaning boshi. Quritmaydigan tozalovchini birga topamiz.', '55% 25%'],
+  niqoblar: ['cat-niqoblar', 'Haftasiga 2 ta niqob — teri dam oladi. Qaysi biri sizga — aytib beraman.', '50% 20%'],
+  toplamlar: ['cat-toplamlar', 'Tayyor toʻplam — oson boshlash. Teringizga mosini 1 daqiqada tanlaymiz.', '60% 25%'],
+  sertifikatlar: ['cat-sertifikatlar', 'Nima sovgʻa qilishni bilmayapsizmi? Sertifikat — doim toʻgʻri tanlov.', '35% 50%'],
+}
+
 export async function generateMetadata({ params, searchParams }: Props): Promise<Metadata> {
   const { lang, slug } = await params
   if (!isLang(lang)) return {}
@@ -38,6 +52,7 @@ export default async function Catalog({ params, searchParams }: Props) {
   const list = applyFilters(data.items, f)
   const shown = list.slice(0, f.n)
   const parent = data.parent
+  const promo = PROMO[slug] || (parent && typeof parent.slug === 'string' ? PROMO[parent.slug] : undefined) || PROMO.serum
 
   const pill = (on: boolean) => ({ className: on ? 'pill dark' : 'pill ghost', style: { minHeight: '44px', flex: 'none', gap: '8px', paddingLeft: '6px' } as const })
   const thumb = (src?: string) => (src ? <img loading="lazy" decoding="async" src={src} alt="" style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover' }} /> : null)
@@ -77,10 +92,10 @@ export default async function Catalog({ params, searchParams }: Props) {
               {shown.slice(0, 3).map((p) => <ProductCard key={p.slug} p={p} lang={lang} />)}
               {shown.length > 3 && (
                 <Link href={L('/maslahatchi')} className="card zoom" style={{ gridColumn: 'span 2', minHeight: '380px', textDecoration: 'none', background: '#2A211E', color: '#FBFAF7', borderRadius: '20px' }}>
-                  <img loading="lazy" decoding="async" src="/img/face-cat.jpg" alt="" style={{ position: 'absolute', right: 0, top: 0, width: '50%', height: '100%', objectFit: 'cover', objectPosition: '50% 30%' }} />
+                  <img loading="lazy" decoding="async" src={`/img/${promo[0]}.jpg`} alt="" style={{ position: 'absolute', right: 0, top: 0, width: '50%', height: '100%', objectFit: 'cover', objectPosition: promo[2] }} />
                   <span style={{ position: 'relative', width: '54%', height: '100%', padding: '28px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: '16px', minHeight: '380px' }}>
                     <span style={{ display: 'inline-flex', gap: '6px', alignItems: 'center', color: '#F2D6D0', fontSize: '13px' }}><Icon name="spark" size={15} /> {tr('AI maslahatchi')}</span>
-                    <span className="h" style={{ fontSize: '30px', lineHeight: 1.1 }}>{tr('Serumlar koʻp, teringiz bitta. Qaysi biri sizniki — 1 daqiqada aytib beraman.')}</span>
+                    <span className="h" style={{ fontSize: '30px', lineHeight: 1.1 }}>{tr(promo[1])}</span>
                     <span className="pill" style={{ background: '#F2D6D0', borderColor: '#F2D6D0', color: '#2A211E', alignSelf: 'flex-start' }}>{tr('Suhbatni boshlash')}</span>
                   </span>
                 </Link>

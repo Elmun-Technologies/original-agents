@@ -14,7 +14,7 @@ export function NotFoundPage({ tr, L, C }: PageProps) {
       <Link href={L("/qidiruv")} style={{display: 'flex', gap: '10px', alignItems: 'center', padding: '0 20px', minHeight: '54px', borderRadius: '999px', background: '#F0EBE5', textDecoration: 'none', color: '#6B5F59', maxWidth: '520px'}}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg> {tr("Masalan: centella ampula")}</Link>
       <div style={{display: 'flex', gap: '8px', flexWrap: 'wrap'}}><Link href={L("/")} className="pill dark">{tr("Bosh sahifa")}</Link><Link href={L("/aksiyalar")} className="pill line">{tr("Aksiyalar")}</Link><Link href={L("/maslahatchi")} className="pill line"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"></path></svg> {tr("Maslahatchi")}</Link></div>
     </div>
-    <div style={{flex: '1 1 420px', minHeight: '420px', position: 'relative'}}><img className="ph" src="/img/face-peach.jpg" alt="" style={{position: 'absolute', inset: '0'}} /></div>
+    <div style={{flex: '1 1 420px', minHeight: '420px', position: 'relative'}}><img className="ph" src="/img/p-404.jpg" alt="" style={{position: 'absolute', inset: '0', objectPosition: '50% 35%'}} /></div>
   </section>
   <section style={{marginTop: '32px'}} aria-labelledby="pp-h">
     <h2 id="pp-h" className="h h2" style={{fontSize: '30px', marginBottom: '16px'}}>{tr("Balki shulardan birini qidirgandirsiz")}</h2>
