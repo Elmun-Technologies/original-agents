@@ -10,6 +10,7 @@ import { RecentlyViewed } from '@/components/Recent'
 import { catalogData } from '@/lib/catalog'
 import { applyFilters, parseFilters } from '@/lib/filters'
 import { href, isLang, t, tn } from '@/lib/i18n'
+import { categoryTitle } from '@/lib/search-titles'
 import { meta } from '@/lib/seo'
 
 // reads searchParams on every request (the layout is ISR otherwise)
@@ -38,7 +39,7 @@ export async function generateMetadata({ params, searchParams }: Props): Promise
   if (!data) return {}
   const filtered = Object.keys(await searchParams).length > 0
   // filter combinations are for people, the plain category page is for search engines
-  return meta(lang, `/katalog/${slug}`, { title: data.cat.title, description: data.cat.seoText, noindex: filtered, follow: true })
+  return meta(lang, `/katalog/${slug}`, { title: categoryTitle(slug, lang, data.cat.title), description: data.cat.seoText, noindex: filtered, follow: true })
 }
 
 export default async function Catalog({ params, searchParams }: Props) {

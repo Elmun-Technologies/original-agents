@@ -74,8 +74,8 @@ export const LANDINGS: Landing[] = [
   {
     kind: 'muammo', slug: 'husnbuzar', match: { concern: 'acne' }, img: '/img/centella-hand.jpg', pos: '50% 40%',
     tag: { uz: 'Husnbuzar', ru: 'Прыщи и акне' },
-    h1: { uz: 'Husnbuzarga qarshi koreys kosmetikasi', ru: 'Корейская косметика от прыщей и акне' },
-    title: { uz: 'Husnbuzarga qarshi original krem va serumlar', ru: 'Оригинальные корейские средства от прыщей' },
+    h1: { uz: 'Husnbuzarga qarshi koreys kosmetikasi', ru: 'Корейская косметика от акне и прыщей' },
+    title: { uz: 'Husnbuzarga qarshi original krem va serumlar', ru: 'Корейские средства от акне и прыщей' },
     description: {
       uz: 'Husnbuzar va qizarishga moyil teri uchun original koreys tonerlar, serumlar va kremlar: centella, BHA, choy daraxti. Toshkent va viloyatlarga yetkazamiz.',
       ru: 'Оригинальные корейские тонеры, сыворотки и кремы для кожи, склонной к прыщам: центелла, BHA, чайное дерево. Доставка по Ташкенту и регионам.',
@@ -106,13 +106,50 @@ export const LANDINGS: Landing[] = [
       { q: { uz: 'Natija qachon koʻrinadi?', ru: 'Когда будет результат?' }, a: { uz: 'Odatda 4–6 haftada: teri yangilanish sikli taxminan shuncha davom etadi. Har kuni vositani almashtirmang.', ru: 'Обычно через 4–6 недель: примерно столько длится цикл обновления кожи. Не меняйте средства каждый день.' } },
       { q: { uz: 'Yogʻli teriga ham krem kerakmi?', ru: 'Нужен ли крем жирной коже?' }, a: { uz: 'Ha. Namlik yetishmasa teri koʻproq yogʻ ishlab chiqaradi. Yengil gel-krem tanlang.', ru: 'Да. Без увлажнения кожа выделяет больше себума. Выбирайте лёгкий гель-крем.' } },
     ],
-    related: ['tarkib/sentella', 'tarkib/niatsinamid', 'muammo/kengaygan-poralar', 'teri-turi/yogli'],
+    related: ['muammo/husnbuzar-izlari', 'tarkib/salitsil-kislotasi', 'tarkib/sentella', 'muammo/kengaygan-poralar'],
+  },
+  {
+    kind: 'muammo', slug: 'husnbuzar-izlari', match: { concern: 'pigment', text: /постакне|post.?acne|blemish|niacinamid|niatsinamid|ниацинамид/i }, img: '/img/face-soft.jpg', pos: '50% 35%',
+    tag: { uz: 'Husnbuzar izlari', ru: 'Постакне' },
+    h1: { uz: 'Husnbuzardan qolgan dogʻ va izlar uchun', ru: 'Средства от постакне и пятен после прыщей' },
+    title: { uz: 'Husnbuzar izlari va dogʻlariga qarshi vositalar', ru: 'Средства от постакне: корейский уход' },
+    description: {
+      uz: 'Husnbuzardan keyin qolgan qizil va qora dogʻlar uchun original koreys serumlari: niatsinamid, centella, vitamin C va har kungi SPF. Toshkent boʻylab yetkazamiz.',
+      ru: 'Оригинальные корейские сыворотки от постакне и пятен после прыщей: ниацинамид, центелла, витамин C и ежедневный SPF. Доставка по Ташкенту и регионам.',
+    },
+    say: { uz: 'Husnbuzar ketdi, dogʻ qoldi. Bu dogʻlar odatda vaqt bilan oqaradi — toʻgʻri parvarish va SPF bu jarayonni tezlashtiradi.', ru: 'Прыщ прошёл, пятно осталось. Такие следы обычно светлеют со временем — правильный уход и SPF помогают этому процессу.' },
+    body: {
+      uz: [
+        'Husnbuzar izlari ikki xil boʻladi: yalligʻlanishdan keyin qolgan qizil yoki qoramtir dogʻ va teri tekisligi buzilgan chuqurcha (chandiq). Birinchisi parvarishga yaxshi javob beradi, ikkinchisi bilan kosmetolog ishlaydi.',
+        'Dogʻlar uchun niatsinamid va vitamin C rangni tekislashga yordam beradi, centella qizarishni tinchlantiradi. Eng muhimi — har kuni SPF: quyosh dogʻlarni toʻqlashtiradi va natijani orqaga qaytaradi.',
+      ],
+      ru: [
+        'Постакне бывает двух видов: красные или тёмные пятна после воспаления и неровности кожи (рубцы). Пятна хорошо отвечают на уход, с рубцами работает косметолог.',
+        'Ниацинамид и витамин C помогают выровнять тон, центелла успокаивает покраснение. Главное — ежедневный SPF: солнце делает пятна темнее и сводит результат на нет.',
+      ],
+    },
+    steps: [
+      { t: { uz: 'Yangi toshmalarni tinchlantirish', ru: 'Успокоить новые высыпания' }, d: { uz: 'Centella toner yoki serum — yangi dogʻlar paydo boʻlmasin.', ru: 'Тонер или сыворотка с центеллой — чтобы не появлялись новые пятна.' } },
+      { t: { uz: 'Dogʻlarga serum', ru: 'Сыворотка на пятна' }, d: { uz: 'Niatsinamid yoki vitamin C serum, kuniga bir marta butun yuzga.', ru: 'Сыворотка с ниацинамидом или витамином C раз в день на всё лицо.' } },
+      SPF_STEP,
+    ],
+    avoid: [
+      { uz: 'Dogʻni skrab bilan «ishqalab ketkazishga» urinmang — teri yana yalligʻlanadi.', ru: 'Не пытайтесь «стереть» пятно скрабом — кожа снова воспалится.' },
+      { uz: 'Chuqur chandiqlar kremdan yoʻqolmaydi — kosmetolog bilan maslahatlashing.', ru: 'Глубокие рубцы кремом не убрать — посоветуйтесь с косметологом.' },
+      DERM,
+    ],
+    faq: [
+      { q: { uz: 'Husnbuzar izlari qancha vaqtda oqaradi?', ru: 'Сколько времени светлеют пятна постакне?' }, a: { uz: 'Odatda bir necha oy. Parvarish va SPF bilan tezroq; SPF siz uzoq qolishi mumkin.', ru: 'Обычно несколько месяцев. С уходом и SPF быстрее; без SPF пятна держатся дольше.' } },
+      { q: { uz: 'Qaysi tarkib eng koʻp yordam beradi?', ru: 'Какой ингредиент помогает больше всего?' }, a: { uz: 'Niatsinamid koʻpchilikka mos va yaxshi chidaladi. Vitamin C ham ishlaydi, lekin sezgir teri uni sekin boshlashi kerak.', ru: 'Ниацинамид подходит большинству и хорошо переносится. Витамин C тоже работает, но чувствительной коже лучше вводить его постепенно.' } },
+      { q: { uz: 'Yangi husnbuzar chiqsa-chi?', ru: 'А если появляются новые прыщи?' }, a: { uz: 'Avval yangi toshmalarni kamaytiring — aks holda yangi dogʻlar qoʻshilaveradi. Husnbuzar sahifasiga qarang.', ru: 'Сначала уменьшите новые высыпания — иначе будут появляться новые пятна. Смотрите страницу про акне.' } },
+    ],
+    related: ['muammo/husnbuzar', 'tarkib/niatsinamid', 'muammo/pigment-doglar', 'tarkib/sentella'],
   },
   {
     kind: 'muammo', slug: 'kengaygan-poralar', match: { concern: 'pores' }, img: '/img/face-light.jpg', pos: '50% 35%',
     tag: { uz: 'Kengaygan poralar', ru: 'Расширенные поры' },
     h1: { uz: 'Kengaygan poralar va qora nuqtalarga qarshi', ru: 'Средства от расширенных пор и чёрных точек' },
-    title: { uz: 'Poralarni toraytiruvchi koreys vositalari', ru: 'Корейские средства для сужения пор' },
+    title: { uz: 'Qora nuqta va kengaygan poralarga qarshi', ru: 'Средства от чёрных точек и расширенных пор' },
     description: {
       uz: 'Kengaygan poralar va qora nuqtalar uchun BHA tonerlar, gidrofil moy, gil niqoblar va niatsinamid serumlar. Original koreys brendlari, yetkazib berish bilan.',
       ru: 'BHA-тонеры, гидрофильные масла, глиняные маски и сыворотки с ниацинамидом от расширенных пор и чёрных точек. Оригинал, доставка по Узбекистану.',
@@ -142,13 +179,13 @@ export const LANDINGS: Landing[] = [
       { q: { uz: 'BHA ni har kuni ishlatsa boʻladimi?', ru: 'Можно ли использовать BHA каждый день?' }, a: { uz: 'Boshlanishda haftasiga 2–3 marta. Teri koʻniksa, koʻproq qilish mumkin. Ertalab SPF majburiy.', ru: 'Начинайте с 2–3 раз в неделю. Когда кожа привыкнет, можно чаще. Утром SPF обязателен.' } },
       { q: { uz: 'Poralar uchun pore-strip (yopishqoq plastir) foydalimi?', ru: 'Полезны ли очищающие полоски для носа?' }, a: { uz: 'Ular faqat yuzadagi qismini oladi va terini tirnashtiradi. Gidrofil moy va BHA yumshoqroq va samaraliroq.', ru: 'Они снимают только верхнюю часть пробки и травмируют кожу. Гидрофильное масло и BHA мягче и эффективнее.' } },
     ],
-    related: ['tarkib/niatsinamid', 'muammo/husnbuzar', 'teri-turi/yogli', 'teri-turi/aralash'],
+    related: ['tarkib/salitsil-kislotasi', 'tarkib/niatsinamid', 'muammo/husnbuzar', 'teri-turi/yogli'],
   },
   {
     kind: 'muammo', slug: 'pigment-doglar', match: { concern: 'pigment' }, img: '/img/face-freckle.jpg', pos: '50% 35%',
     tag: { uz: 'Pigment dogʻlar', ru: 'Пигментация' },
-    h1: { uz: 'Pigment dogʻlar va sepkilga qarshi vositalar', ru: 'Средства от пигментных пятен и веснушек' },
-    title: { uz: 'Dogʻ va sepkil uchun koreys vositalari', ru: 'Корейская косметика от пигментации' },
+    h1: { uz: 'Yuzdagi dogʻlar, pigment va sepkilga qarshi', ru: 'Средства от пигментных пятен и веснушек' },
+    title: { uz: 'Yuzdagi dogʻlar va sepkilga qarshi vositalar', ru: 'Средства от пигментации и веснушек' },
     description: {
       uz: 'Yuzdagi pigment dogʻlar, sepkil va husnbuzar qoldigʻiga qarshi original koreys serum va kremlar: niatsinamid, vitamin C, arbutin. Yetkazib berish bilan.',
       ru: 'Сыворотки и кремы из Кореи от пигментных пятен, веснушек и следов постакне: ниацинамид, витамин C, арбутин. Оригинал, доставка по Узбекистану.',
@@ -179,13 +216,13 @@ export const LANDINGS: Landing[] = [
       { q: { uz: 'Niatsinamid va vitamin C ni birga ishlatsa boʻladimi?', ru: 'Можно ли сочетать ниацинамид и витамин C?' }, a: { uz: 'Ha, zamonaviy formulalarda ular birga ishlaydi. Sezgir teri boʻlsa, vitamin C ni ertalab, niatsinamidni kechqurun surting.', ru: 'Да, в современных формулах они совместимы. Для чувствительной кожи наносите витамин C утром, ниацинамид — вечером.' } },
       { q: { uz: 'Husnbuzar qoldigʻi ham ketadimi?', ru: 'Уйдут ли следы постакне?' }, a: { uz: 'Qizgʻish va qoramtir qoldiqlar odatda bir necha oyda ochiladi; serum va SPF bu jarayonni tezlashtiradi. Chuqur chandiqlar kosmetika bilan ketmaydi.', ru: 'Красные и тёмные следы обычно светлеют за несколько месяцев, сыворотка и SPF ускоряют процесс. Глубокие рубцы косметикой не убрать.' } },
     ],
-    related: ['tarkib/niatsinamid', 'tarkib/guruch', 'muammo/xira-teri', 'muammo/husnbuzar'],
+    related: ['muammo/husnbuzar-izlari', 'tarkib/niatsinamid', 'tarkib/guruch', 'muammo/xira-teri'],
   },
   {
     kind: 'muammo', slug: 'ajinlar', match: { concern: 'wrinkles' }, img: '/img/mature-1.jpg', pos: '50% 30%',
     tag: { uz: 'Ajinlar', ru: 'Морщины' },
     h1: { uz: 'Ajinlarga qarshi koreys kosmetikasi', ru: 'Корейская косметика от морщин' },
-    title: { uz: 'Ajinga qarshi original krem va serumlar', ru: 'Оригинальные корейские кремы от морщин' },
+    title: { uz: 'Ajinga qarshi krem va serumlar (original)', ru: 'Крем от морщин: корейские оригиналы' },
     description: {
       uz: 'Birinchi ajinlar va elastiklik uchun original koreys serum va kremlar: retinol, peptidlar, salyangoz mutsini. 25+ va 35+ yosh uchun, yetkazib beramiz.',
       ru: 'Оригинальные корейские сыворотки и кремы от первых морщин: ретинол, пептиды, муцин улитки. Уход для 25+ и 35+, доставка по Узбекистану.',
@@ -406,7 +443,7 @@ export const LANDINGS: Landing[] = [
     kind: 'tarkib', slug: 'niatsinamid', match: { text: /niacinamid|niatsinamid|ниацинамид/i }, img: '/img/p-cosdebaha.jpg', pos: '50% 50%',
     tag: { uz: 'Niatsinamid', ru: 'Ниацинамид' },
     h1: { uz: 'Niatsinamidli koreys kosmetikasi', ru: 'Корейская косметика с ниацинамидом' },
-    title: { uz: 'Niatsinamidli original serum va kremlar', ru: 'Оригинальные сыворотки с ниацинамидом' },
+    title: { uz: 'Niatsinamidli original serum va kremlar', ru: 'Ниацинамид: корейские сыворотки и кремы' },
     description: {
       uz: 'Niatsinamid (vitamin B3) yogʻlanishni, poralarni va dogʻlarni kamaytirishga yordam beradi. Original koreys serum, toner va kremlar, yetkazib berish bilan.',
       ru: 'Ниацинамид (витамин B3) помогает уменьшить жирность, поры и пигментацию. Оригинальные корейские сыворотки, тонеры и кремы с доставкой по Узбекистану.',
@@ -511,7 +548,7 @@ export const LANDINGS: Landing[] = [
     kind: 'tarkib', slug: 'gialuron-kislotasi', match: { text: /hyaluron|gialuron|гиалурон/i }, img: '/img/serum-eucalyptus.jpg', pos: '50% 50%',
     tag: { uz: 'Gialuron kislotasi', ru: 'Гиалуроновая кислота' },
     h1: { uz: 'Gialuron kislotali koreys kosmetikasi', ru: 'Корейская косметика с гиалуроновой кислотой' },
-    title: { uz: 'Gialuron kislotali serum va kremlar', ru: 'Сыворотки с гиалуроновой кислотой' },
+    title: { uz: 'Gialuron kislotali serum va kremlar', ru: 'Гиалуроновая кислота: сыворотки и кремы' },
     description: {
       uz: 'Gialuron kislotasi terini chuqur namlaydi va toʻldiradi. Original koreys serum, toner va kremlar Toshkentda, butun Oʻzbekistonga yetkazib berish bilan.',
       ru: 'Гиалуроновая кислота глубоко увлажняет и наполняет кожу. Оригинальные корейские сыворотки, тонеры и кремы с доставкой по Узбекистану.',
@@ -546,7 +583,7 @@ export const LANDINGS: Landing[] = [
     kind: 'tarkib', slug: 'retinol', match: { text: /retinol|retinal\b|ретинол|ретинал/i }, img: '/img/dropper-hand.jpg', pos: '50% 50%',
     tag: { uz: 'Retinol', ru: 'Ретинол' },
     h1: { uz: 'Retinolli koreys kosmetikasi', ru: 'Корейская косметика с ретинолом' },
-    title: { uz: 'Retinolli original serum va kremlar', ru: 'Корейские сыворотки с ретинолом' },
+    title: { uz: 'Retinolli original serum va kremlar', ru: 'Ретинол: корейские сыворотки и кремы' },
     description: {
       uz: 'Retinol ajinlar, notekis rang va kengaygan poralarga qarshi. Yangi boshlovchilar uchun yumshoq koreys retinol vositalari va qoʻllash jadvali. Yetkazamiz.',
       ru: 'Ретинол против морщин, неровного тона и расширенных пор. Мягкие корейские средства с ретинолом для новичков и схема применения. Доставка.',
@@ -577,6 +614,42 @@ export const LANDINGS: Landing[] = [
       { q: { uz: 'Qishda yoki yozda boshlagan maʼqulmi?', ru: 'Когда лучше начинать — зимой или летом?' }, a: { uz: 'Quyosh kamroq boʻlgan kuz-qish qulayroq, lekin har qanday faslda SPF bilan boshlash mumkin.', ru: 'Удобнее осенью-зимой, когда меньше солнца, но с SPF можно начинать в любой сезон.' } },
     ],
     related: ['muammo/ajinlar', 'tarkib/sentella', 'muammo/pigment-doglar', 'tarkib/niatsinamid'],
+  },
+  {
+    kind: 'tarkib', slug: 'salitsil-kislotasi', match: { text: /salicyl|салицил|salitsil|\bbha\b|willow bark/i }, img: '/img/face-light.jpg', pos: '50% 35%',
+    tag: { uz: 'Salitsil kislotasi (BHA)', ru: 'Салициловая кислота' },
+    h1: { uz: 'Salitsil kislotasi (BHA) bilan koreys kosmetikasi', ru: 'Корейская косметика с салициловой кислотой' },
+    title: { uz: 'Salitsil kislotasi (BHA): toner va serumlar', ru: 'Салициловая кислота: тонеры и сыворотки' },
+    description: {
+      uz: 'Salitsil kislotali (BHA) original koreys tonerlari, serumlari va koʻpiklari: qora nuqta, poralar va husnbuzarga moyil teri uchun. Toshkent boʻylab yetkazamiz.',
+      ru: 'Оригинальные корейские тонеры, сыворотки и пенки с салициловой кислотой (BHA): для чёрных точек, пор и кожи, склонной к прыщам. Доставка по Ташкенту.',
+    },
+    say: { uz: 'BHA yogʻda eriydi va pora ichiga kiradi. Shuning uchun qora nuqta va yogʻli teri uchun asosiy kislota hisoblanadi.', ru: 'BHA растворяется в жире и проникает в поры. Поэтому это главная кислота для чёрных точек и жирной кожи.' },
+    body: {
+      uz: [
+        'Salitsil kislotasi (BHA) teri yuzasidagi oʻlik hujayralarni yumshatadi va pora ichidagi yogʻni eritadi. Koreys vositalarida u odatda past konsentratsiyada boʻladi va centella yoki choy daraxti bilan birga keladi — shuning uchun yumshoqroq ishlaydi.',
+        'Uni toner, serum yoki koʻpik shaklida uchratasiz. Boshlash uchun haftasiga 2–3 marta kechqurun yetarli. Kislotali parvarishdan keyin ertalab SPF majburiy.',
+      ],
+      ru: [
+        'Салициловая кислота (BHA) размягчает ороговевшие клетки и растворяет кожный жир внутри пор. В корейских средствах она обычно в мягкой концентрации и в паре с центеллой или чайным деревом — поэтому работает деликатнее.',
+        'Встречается в тонерах, сыворотках и пенках. Для начала достаточно 2–3 раз в неделю вечером. После кислот утром SPF обязателен.',
+      ],
+    },
+    steps: [
+      { t: { uz: 'Yumshoq tozalash', ru: 'Мягкое очищение' }, d: { uz: 'Past pH li koʻpik yoki BHA li koʻpik.', ru: 'Пенка с низким pH или пенка с BHA.' } },
+      { t: { uz: 'BHA toner yoki serum', ru: 'BHA-тонер или сыворотка' }, d: { uz: 'Kechqurun, haftasiga 2–3 marta, keyin namlovchi krem.', ru: 'Вечером 2–3 раза в неделю, затем увлажняющий крем.' } },
+      SPF_STEP,
+    ],
+    avoid: [
+      { uz: 'BHA ni bir kechada retinol yoki boshqa kuchli kislota bilan birga ishlatmang.', ru: 'Не сочетайте BHA в один вечер с ретинолом или другими сильными кислотами.' },
+      { uz: 'Homiladorlikda kislotali parvarishni shifokor bilan kelishing.', ru: 'Во время беременности кислотный уход согласуйте с врачом.' },
+    ],
+    faq: [
+      { q: { uz: 'BHA va AHA farqi nima?', ru: 'Чем BHA отличается от AHA?' }, a: { uz: 'AHA suvda eriydi va teri yuzasini yangilaydi; BHA yogʻda eriydi va pora ichiga kiradi. Yogʻli teri va qora nuqtaga BHA koʻproq mos.', ru: 'AHA растворяется в воде и обновляет поверхность кожи; BHA растворяется в жире и проникает в поры. Жирной коже и чёрным точкам больше подходит BHA.' } },
+      { q: { uz: 'Quruq teriga mosmi?', ru: 'Подходит ли сухой коже?' }, a: { uz: 'Ha, lekin kamroq: haftasiga 1–2 marta va albatta namlovchi krem bilan.', ru: 'Да, но реже: 1–2 раза в неделю и обязательно с увлажняющим кремом.' } },
+      { q: { uz: 'Har kuni ishlatsa boʻladimi?', ru: 'Можно ли использовать каждый день?' }, a: { uz: 'Yumshoq BHA koʻpik yoki toner bilan teri koʻnikkandan keyin mumkin. Qizarish yoki achishish boʻlsa, kamaytiring.', ru: 'С мягкой пенкой или тонером — когда кожа привыкнет. При покраснении или жжении используйте реже.' } },
+    ],
+    related: ['muammo/kengaygan-poralar', 'muammo/husnbuzar', 'teri-turi/yogli', 'tarkib/niatsinamid'],
   },
   {
     kind: 'tarkib', slug: 'guruch', match: { text: /\brice\b|oryza|guruch|рисов|экстракт риса/i }, img: '/img/p-boj-glow.jpg', pos: '50% 50%',
