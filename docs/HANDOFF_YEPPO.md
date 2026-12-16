@@ -13,6 +13,15 @@ Holat sanasi: 2026-11-25. Kod `master`'da (PR #1 qoʻshilgan). Egasi bajaradigan
 - Lekin `https://web-k0dffhjims7lucm6ytxly88v.2.29.137.243.sslip.io/uz` 2026-11-25 05:46 (Toshkent) da egasida Basic-auth soʻradi, yaʼni Yeppo konteynerlari serverda **ishlayapti** (yoki ishlagan). Taxmin (tekshirilmagan): Coolify bazasi qayta oʻrnatilgan/tozalangan, konteynerlar boshqaruvsiz (yetim) qolgan.
 - 2026-11-25 ~06:03 (Toshkent) egasi adashib **Poizon resursini** Redeploy qildi: commit `6e03401`, «Manual», 2 daq 1 s, «Finished». Poizon kodi (`app/`, root `Dockerfile`, root `docker-compose.yml`) men tomondan oʻzgartirilmagan, shuning uchun xatti-harakati oʻzgarmasligi kerak. Baribir tekshiring: u resursning Environment Variables’ida `BOT_HOLD=true` boʻlishi kerak (bot «pauzada» degani shu, konteyner oʻchirilgani emas).
 
+## 0b. 2026-12-16: SEO landinglar (branch `claude/seo-landings`)
+
+| Nima | Qayerda | Esda tuting |
+|---|---|---|
+| Muammo / teri turi / ingredient sahifalari (15 ta + 3 hub, uz/ru) | `lib/landings.ts` (matn), `lib/landing-data.ts` (mahsulot tanlovi), `lib/landing-route.tsx`, `components/pages/Landing.tsx`, `app/(frontend)/[lang]/{muammo,teri-turi,tarkib}` | Mahsuloti yoʻq sahifa `noindex` va sitemap’da yoʻq. Ingredient sahifasi mahsulot nomi, `need`, `summary` va `ingredients` matniga qaraydi — INCI ni toʻliq kiriting. Sarlavha ≤60, tavsif ≤160 belgi: `tests/int/landings.int.spec.ts` |
+| Reja va kalit soʻzlar | `docs/SEO_PLAN.md`, `docs/seo/keywords-2026-12-16.md` | Talab — baho; domen ochilgach Search Console/Wordstat bilan tekshiriladi |
+
+Tekshiruv: tsc toza, lint 0 xato, integratsiya 215/215, `pnpm build` muvaffaqiyatli. E2E bu sessiyada ishlatilmadi (sandbox’da Chromium yoʻq).
+
 ## 0a. 2026-11-28: qoʻshilganlar (branch `claude/admin-google-launch`)
 
 | Nima | Qayerda | Esda tuting |

@@ -10,7 +10,7 @@ import { useShop } from './shop'
 const COLS: [string, [string, string][]][] = [
   ['Doʻkon', [['Katalog', '/yuz-parvarishi'], ['Aksiyalar', '/aksiyalar'], ['Brendlar', '/brendlar'], ['Kim uchun', '/kim-uchun/18-25'], ['Sovgʻalar', '/sovgalar']]],
   ['Xaridorga', [['Buyurtmani kuzatish', '/kabinet'], ['Bonus dasturi', '/bonus'], ['Yetkazish va toʻlov', '/yordam/yetkazish'], ['Qaytarish', '/yordam/qaytarish'], ['Originallikni tekshirish', '/yordam/originallik']]],
-  ['Bilim', [['Jurnal', '/jurnal'], ['AI maslahatchi', '/maslahatchi'], ['Rutina quruvchi', '/rutina'], ['Ingredientlar lugʻati', '/jurnal#lugat']]],
+  ['Bilim', [['Muammo boʻyicha', '/muammo'], ['Teri turi boʻyicha', '/teri-turi'], ['Ingredientlar lugʻati', '/tarkib'], ['Jurnal', '/jurnal'], ['AI maslahatchi', '/maslahatchi'], ['Rutina quruvchi', '/rutina']]],
 ]
 
 export function Footer({ lang, telegramUrl }: { lang: Lang; telegramUrl: string }) {

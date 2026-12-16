@@ -1,5 +1,6 @@
 // llms.txt (llmstxt.org): a short map of the shop for AI assistants and answer engines.
 import { getStore, payload } from '@/lib/catalog'
+import { KIND_INFO, LANDINGS, landingPath } from '@/lib/landings'
 import { siteUrl } from '@/lib/site'
 
 export const dynamic = 'force-dynamic' // reads the database (not available while the Docker image builds)
@@ -23,6 +24,9 @@ export async function GET() {
 ${cats.docs.filter((c) => c.slug !== 'sertifikatlar').map((c) => `- [${c.title}](${site}/uz/katalog/${c.slug})`).join('\n')}
 - [Sale and best sellers](${site}/uz/aksiyalar)
 - [Gifts and gift certificates](${site}/uz/sovgalar)
+
+## Skin concerns, skin types and ingredients
+${(Object.keys(KIND_INFO) as (keyof typeof KIND_INFO)[]).map((k) => `- [${KIND_INFO[k].h1.uz}](${site}/uz/${k})\n${LANDINGS.filter((l) => l.kind === k).map((l) => `  - [${l.h1.uz}](${site}/uz${landingPath(l)})`).join('\n')}`).join('\n')}
 
 ## Brands
 ${brands.docs.map((b) => `- [${b.name}](${site}/uz/brend/${b.slug})`).join('\n')}

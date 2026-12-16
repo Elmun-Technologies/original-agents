@@ -16,7 +16,7 @@ import { siteUrl } from '@/lib/site'
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params
-  return isLang(lang) ? meta(lang, '/', { title: t(lang, 'Koreys kosmetikasi internet doʻkoni'), description: t(lang, 'Original koreys kosmetikasi Toshkentda: serumlar, kremlar, SPF va toʻplamlar. Har partiyaning hujjati bor, tez yetkazib beramiz.') }) : {}
+  return isLang(lang) ? meta(lang, '/', { title: t(lang, 'Original koreys kosmetikasi Toshkentda'), description: t(lang, 'Original koreys kosmetikasi Toshkentda: serumlar, kremlar, SPF va toʻplamlar. Har partiyaning hujjati bor, tez yetkazib beramiz.') }) : {}
 }
 
 export default async function Home({ params }: { params: Promise<{ lang: string }> }) {
