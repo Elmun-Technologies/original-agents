@@ -1,6 +1,6 @@
 # Yeppo — SEO reja va sahifalar xaritasi
 
-Sana: 2026-12-16. Kalit soʻzlar tadqiqoti: [seo/keywords-2026-12-16.md](seo/keywords-2026-12-16.md).
+Sana: 2026-12-16. **Real raqamlar (Google Keyword Planner, Oʻzbekiston):** [seo/keyword-planner-2026-12.md](seo/keyword-planner-2026-12.md). Oldingi taxminiy tadqiqot: [seo/keywords-2026-12-16.md](seo/keywords-2026-12-16.md).
 
 ## Asosiy qaror
 
@@ -11,7 +11,7 @@ Yeppo organik qidiruv orqali oʻsadi. Raqobat holati (2026-12-16 qidiruv natijal
 
 Boʻsh joy: **muammo, teri turi va ingredient boʻyicha sahifalar + oʻzbekcha qoʻllanmalar**. Shu yerdan boshlaymiz.
 
-> Talab koʻrsatkichlari (High/Med/Low) — baho, oʻlchangan raqam emas. Domen ochilgach Search Console va Yandex Wordstat (bepul, login kerak) bilan tekshiriladi.
+> Quyidagi High/Med/Low baholar Keyword Planner raqamlari bilan yangilandi (yuqoridagi havola). Asosiy farq: Google'da qidiruvning ~75% ruscha, brend va tarkib soʻzlari eng katta. Domen ochilgach Search Console va Yandex Wordstat (bepul, login kerak) bilan tekshiriladi.
 
 ## Qurilgan sahifalar (PR: SEO landings)
 
@@ -21,6 +21,7 @@ Matn kodda: `web/src/lib/landings.ts` (uz + ru). Mahsulotlar katalogdan avtomati
 |---|---|---|
 | `/muammo` | — (hub) | — |
 | `/muammo/husnbuzar` | husnbuzarga qarshi krem / крем от прыщей | `concerns = acne` |
+| `/muammo/husnbuzar-izlari` | husnbuzar izlari / постакне (480) | `concerns = pigment` yoki niatsinamid |
 | `/muammo/kengaygan-poralar` | qora nuqtalar, poralar / сужение пор | `concerns = pores` |
 | `/muammo/pigment-doglar` | dogʻ, sepkil ketkazish / от пигментации | `concerns = pigment` |
 | `/muammo/ajinlar` | ajinga qarshi krem / крем от морщин | `concerns = wrinkles` |
@@ -49,3 +50,10 @@ Har sahifada: H1, 2 abzats izoh, «3 qadam», mahsulotlar, «ehtiyot boʻling»,
 3. **Yangi kategoriya:** koʻz osti patchlari (`/katalog/koz-osti-patchlari`) — talab bor, katalogda yoʻq.
 4. **Bitta yetkazish sahifasi** viloyatlar roʻyxati bilan (har shahar uchun alohida sahifa emas — «doorway» xavfi).
 5. **Search Console maʼlumoti kelgach (4–6 hafta):** taassurot bor, lekin klik kam sahifalarning title/description’ini yangilash; yangi muammo/tarkib sahifalari (BHA/AHA, vitamin C, heartleaf, xira teri → glass skin).
+
+
+## Keyword Planner'dan keyin (2026-12-16)
+
+- `/tarkib/salitsil-kislotasi` qoʻshildi (салициловая кислота 3,600/oy).
+- Brend va kategoriya sahifalarining title'lari real soʻrovlarga moslandi: `web/src/lib/search-titles.ts`.
+- Keyingi qadam: Yandex Wordstat, domen ochilgach Search Console.
