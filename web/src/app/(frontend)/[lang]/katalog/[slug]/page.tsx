@@ -27,7 +27,7 @@ const PROMO: Record<string, [string, string, string]> = {
   spf: ['cat-spf', 'Quyosh har kuni bor. Teringizga yengil, iz qoldirmaydigan SPF ni birga tanlaymiz.', '50% 25%'],
   krem: ['cat-krem', 'Krem teringizni yopib turadi. Qaysi biri sizga mos — 1 daqiqada aytib beraman.', '55% 25%'],
   tozalash: ['cat-tozalash', 'Toza teri — hamma narsaning boshi. Quritmaydigan tozalovchini birga topamiz.', '55% 25%'],
-  niqoblar: ['cat-niqoblar', 'Haftasiga 2 ta niqob — teri dam oladi. Qaysi biri sizga — aytib beraman.', '50% 20%'],
+  niqoblar: ['cat-niqoblar', 'Haftasiga 2 ta maska — teri dam oladi. Qaysi biri sizga — aytib beraman.', '50% 20%'],
   toplamlar: ['cat-toplamlar', 'Tayyor toʻplam — oson boshlash. Teringizga mosini 1 daqiqada tanlaymiz.', '60% 25%'],
   sertifikatlar: ['cat-sertifikatlar', 'Nima sovgʻa qilishni bilmayapsizmi? Sertifikat — doim toʻgʻri tanlov.', '35% 50%'],
 }

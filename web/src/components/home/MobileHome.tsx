@@ -12,7 +12,7 @@ import type { Slide } from './Hero'
 
 const CATS: [string, string, string][] = [
   ['Serumlar', '/katalog/serum', 'p-boj-glow'], ['SPF', '/katalog/spf', 'spf-missha'], ['Tozalash', '/katalog/tozalash', 'gel'],
-  ['Niqoblar', '/katalog/niqoblar', 'sheet-mask'], ['Kremlar', '/katalog/krem', 'cream-smear'], ['Toʻplamlar', '/katalog/toplamlar', 'p-flatlay-pink'],
+  ['Maskalar', '/katalog/niqoblar', 'sheet-mask'], ['Kremlar', '/katalog/krem', 'cream-smear'], ['Toʻplamlar', '/katalog/toplamlar', 'p-flatlay-pink'],
 ]
 const SEGS: [string, string][] = [['Erkaklar', 'erkaklar'], ['18–25', '18-25'], ['25–35', '25-35'], ['35+', '35'], ['Boʻlajak onalar', 'onalar']]
 

@@ -108,7 +108,7 @@ export type CatalogItem = HomeCard & { stock: number; brandSlug: string; created
 
 const TYPE_PLURAL: Record<string, string> = {
   Ampula: 'Ampulalar', Serum: 'Serumlar', Essensiya: 'Essensiyalar', Toner: 'Tonerlar', Krem: 'Kremlar',
-  SPF: 'SPF', Niqob: 'Niqoblar', Tozalovchi: 'Tozalovchilar', 'Toʻplam': 'Toʻplamlar',
+  SPF: 'SPF', Maska: 'Maskalar', Tozalovchi: 'Tozalovchilar', 'Toʻplam': 'Toʻplamlar',
 }
 
 /** Everything the catalog page needs for one category (filtering happens on the page, see lib/filters.ts). */

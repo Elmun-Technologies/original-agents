@@ -17,7 +17,7 @@ const NAV: [string, string, string][] = [
   ['/yuz-parvarishi', 'Yuz parvarishi', 'face'],
   ['/katalog/tozalash', 'Tozalash', 'clean'],
   ['/katalog/spf', 'SPF', 'spf'],
-  ['/katalog/niqoblar', 'Niqoblar', 'mask'],
+  ['/katalog/niqoblar', 'Maskalar', 'mask'],
   ['/katalog/makiyaj', 'Makiyaj', 'makeup'],
   ['/katalog/soch-va-tana', 'Soch va tana', 'body'],
   ['/kim-uchun/18-25', 'Kim uchun', 'who'],
@@ -28,7 +28,7 @@ type MegaItem = [string, string]
 const MEGA: [string, MegaItem[]][] = [
   ['Yuz parvarishi', [
     ['Tozalovchilar', '/katalog/tozalash'], ['Tonerlar va padlar', '/katalog/toner'], ['Essensiyalar', '/katalog/essensiya'],
-    ['Serum va ampulalar', '/katalog/serum'], ['Kremlar', '/katalog/krem'], ['Quyoshdan himoya', '/katalog/spf'], ['Niqoblar', '/katalog/niqoblar'],
+    ['Serum va ampulalar', '/katalog/serum'], ['Kremlar', '/katalog/krem'], ['Quyoshdan himoya', '/katalog/spf'], ['Maskalar', '/katalog/niqoblar'],
   ]],
   ['Muammo boʻyicha', [
     ['Toshma va qizarish', '/katalog/serum?muammo=acne'], ['Kengaygan poralar', '/katalog/serum?muammo=pores'], ['Pigment dogʻlar', '/katalog/serum?muammo=pigment'],
