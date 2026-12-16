@@ -19,7 +19,10 @@ export async function generateMetadata({ params }: Props) {
   const { lang, slug } = await params
   if (!isLang(lang)) return {}
   const b = await load(lang, slug)
-  return b ? meta(lang, `/brend/${slug}`, { title: brandTitle(b.name, lang), description: b.about ?? b.tagline }) : {}
+  if (!b) return {}
+  // a brand added before its products (catalog filled later in the admin) is not shown to search engines yet
+  const { totalDocs } = await (await payload()).count({ collection: 'products', where: { brand: { equals: b.id } } })
+  return meta(lang, `/brend/${slug}`, { title: brandTitle(b.name, lang), description: b.about ?? b.tagline, noindex: totalDocs === 0, follow: true })
 }
 
 export default async function Page({ params }: Props) {

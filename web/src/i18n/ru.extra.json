@@ -160,7 +160,7 @@
  "Yetkazish, toʻlov, qaytarish va originallik haqida savollarga javoblar.": "Ответы о доставке, оплате, возврате и оригинальности.",
  "Koreys parvarishi haqida maqolalar: tarkiblar, rutina, teri turlari — oddiy tilda.": "Статьи о корейском уходе: составы, рутина, типы кожи — простым языком.",
  "Koreys kosmetikasiga chegirmalar va eng koʻp sotilayotgan mahsulotlar.": "Скидки на корейскую косметику и самые продаваемые товары.",
- "Yuz parvarishi: serumlar, tonerlar, kremlar, SPF va niqoblar — teri turi va muammo boʻyicha tanlang.": "Уход за лицом: сыворотки, тонеры, кремы, SPF и маски — подбор по типу кожи и задаче.",
+ "Yuz parvarishi: serumlar, tonerlar, kremlar, SPF va maskalar — teri turi va muammo boʻyicha tanlang.": "Уход за лицом: сыворотки, тонеры, кремы, SPF и маски — подбор по типу кожи и задаче.",
  "Sovgʻa gʻoyalari va sovgʻa sertifikatlari: kim uchun va qancha byudjetga — tez tanlang.": "Идеи подарков и подарочные сертификаты: для кого и в каком бюджете — быстрый выбор.",
  "Koreys kosmetikasi brendlari A–Z: original mahsulotlar, partiya hujjatlari bilan.": "Бренды корейской косметики A–Z: оригинальная продукция с документами на партию.",
  "Bir necha savolga javob bering — teringizga mos parvarishni tanlab beramiz. Tibbiy tashxis emas.": "Ответьте на несколько вопросов — подберём уход для вашей кожи. Не медицинский диагноз.",
@@ -474,7 +474,7 @@
  "Quyosh har kuni bor. Teringizga yengil, iz qoldirmaydigan SPF ni birga tanlaymiz.": "Солнце есть каждый день. Подберём лёгкий SPF без следов на коже.",
  "Krem teringizni yopib turadi. Qaysi biri sizga mos — 1 daqiqada aytib beraman.": "Крем бережёт вашу кожу. Какой подойдёт вам — скажу за 1 минуту.",
  "Toza teri — hamma narsaning boshi. Quritmaydigan tozalovchini birga topamiz.": "Чистая кожа — начало всего. Найдём очищение, которое не сушит.",
- "Haftasiga 2 ta niqob — teri dam oladi. Qaysi biri sizga — aytib beraman.": "2 маски в неделю — и кожа отдыхает. Подскажу, какая ваша.",
+ "Haftasiga 2 ta maska — teri dam oladi. Qaysi biri sizga — aytib beraman.": "2 маски в неделю — и кожа отдыхает. Подскажу, какая ваша.",
  "Tayyor toʻplam — oson boshlash. Teringizga mosini 1 daqiqada tanlaymiz.": "Готовый набор — лёгкий старт. Подберём ваш за 1 минуту.",
  "Nima sovgʻa qilishni bilmayapsizmi? Sertifikat — doim toʻgʻri tanlov.": "Не знаете, что подарить? Сертификат — всегда верный выбор.",
  "Batafsil": "Подробнее",
@@ -486,5 +486,8 @@
  "Qanday qoʻllash: 3 qadam": "Как применять: 3 шага",
  "Bu yoʻnalish uchun mahsulotlar tez orada qoʻshiladi.": "Средства для этого раздела скоро появятся.",
  "Teri turi boʻyicha": "По типу кожи",
- "Original koreys kosmetikasi Toshkentda": "Оригинальная корейская косметика в Ташкенте"
+ "Original koreys kosmetikasi Toshkentda": "Оригинальная корейская косметика в Ташкенте",
+ "Noni ampula": "Ампула с нони",
+ "Dogʻlar uchun serum": "Сыворотка от пятен",
+ "Maskalar": "Маски"
 }

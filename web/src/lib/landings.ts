@@ -151,14 +151,14 @@ export const LANDINGS: Landing[] = [
     h1: { uz: 'Kengaygan poralar va qora nuqtalarga qarshi', ru: 'Средства от расширенных пор и чёрных точек' },
     title: { uz: 'Qora nuqta va kengaygan poralarga qarshi', ru: 'Средства от чёрных точек и расширенных пор' },
     description: {
-      uz: 'Kengaygan poralar va qora nuqtalar uchun BHA tonerlar, gidrofil moy, gil niqoblar va niatsinamid serumlar. Original koreys brendlari, yetkazib berish bilan.',
+      uz: 'Kengaygan poralar va qora nuqtalar uchun BHA tonerlar, gidrofil moy, gil maskalar va niatsinamid serumlar. Original koreys brendlari, yetkazib berish bilan.',
       ru: 'BHA-тонеры, гидрофильные масла, глиняные маски и сыворотки с ниацинамидом от расширенных пор и чёрных точек. Оригинал, доставка по Узбекистану.',
     },
     say: { uz: 'Poralarni butunlay «yopib» boʻlmaydi, lekin ularni toza tutsangiz koʻzga kamroq tashlanadi.', ru: 'Поры нельзя «закрыть» навсегда, но если держать их чистыми, они заметно меньше бросаются в глаза.' },
     body: {
       uz: [
         'Poralar (teri gʻovaklari) yogʻ va oʻlik hujayralar bilan toʻlganda kengroq koʻrinadi, burun va iyakda qora nuqtalar paydo boʻladi. Poralar hajmi asosan irsiyat va teri turiga bogʻliq, shuning uchun maqsad — ularni muntazam tozalab, teri tusini tekislash.',
-        'Ikki bosqichli tozalash (gidrofil moy, keyin koʻpik) kosmetika va SPF ni toʻliq yuvadi. BHA kislotasi yogʻda eriydi va pora ichiga kiradi, niatsinamid yogʻlanishni kamaytirishga yordam beradi, gil niqob haftasiga bir-ikki marta ortiqcha yogʻni tortib oladi.',
+        'Ikki bosqichli tozalash (gidrofil moy, keyin koʻpik) kosmetika va SPF ni toʻliq yuvadi. BHA kislotasi yogʻda eriydi va pora ichiga kiradi, niatsinamid yogʻlanishni kamaytirishga yordam beradi, gil maska haftasiga bir-ikki marta ortiqcha yogʻni tortib oladi.',
       ],
       ru: [
         'Поры выглядят шире, когда забиты себумом и ороговевшими клетками, а на носу и подбородке появляются чёрные точки. Размер пор во многом зависит от генетики и типа кожи, поэтому цель — регулярно их очищать и выравнивать тон.',
@@ -168,7 +168,7 @@ export const LANDINGS: Landing[] = [
     steps: [
       { t: { uz: 'Kechqurun ikki bosqichli tozalash', ru: 'Вечером двойное очищение' }, d: { uz: 'Avval gidrofil moy yoki balzam, keyin yumshoq koʻpik.', ru: 'Сначала гидрофильное масло или бальзам, затем мягкая пенка.' } },
       { t: { uz: 'BHA va niatsinamid', ru: 'BHA и ниацинамид' }, d: { uz: 'BHA toner haftasiga 2–3 marta, niatsinamid serum har kuni.', ru: 'BHA-тонер 2–3 раза в неделю, сыворотка с ниацинамидом каждый день.' } },
-      { t: { uz: 'Haftada bir — gil niqob', ru: 'Раз в неделю — глиняная маска' }, d: { uz: 'Faqat yogʻli zonaga (burun, peshona, iyak) 10 daqiqa.', ru: 'Только на Т-зону (нос, лоб, подбородок) на 10 минут.' } },
+      { t: { uz: 'Haftada bir — gil maska', ru: 'Раз в неделю — глиняная маска' }, d: { uz: 'Faqat yogʻli zonaga (burun, peshona, iyak) 10 daqiqa.', ru: 'Только на Т-зону (нос, лоб, подбородок) на 10 минут.' } },
     ],
     avoid: [
       { uz: 'Qora nuqtalarni barmoq bilan siqmang — pora yanada kengayadi.', ru: 'Не выдавливайте чёрные точки пальцами — пора растягивается ещё больше.' },
@@ -377,7 +377,7 @@ export const LANDINGS: Landing[] = [
     body: {
       uz: [
         'Aralash teri eng koʻp uchraydigan turlardan biri: T-zona (peshona, burun, iyak) yogʻli, yonoqlar normal yoki quruq. Shuning uchun bitta «yogʻli teri uchun» yoki «quruq teri uchun» vosita hamma joyga mos kelmaydi.',
-        'Asos — yengil namlik butun yuzga (toner, essensiya, yengil krem). Unga qoʻshimcha: BHA yoki gil niqob faqat T-zonaga, quruq joylarga esa qoʻshimcha krem qatlami. Niatsinamid va centella ikkala zona bilan ham yaxshi ishlaydi.',
+        'Asos — yengil namlik butun yuzga (toner, essensiya, yengil krem). Unga qoʻshimcha: BHA yoki gil maska faqat T-zonaga, quruq joylarga esa qoʻshimcha krem qatlami. Niatsinamid va centella ikkala zona bilan ham yaxshi ishlaydi.',
       ],
       ru: [
         'Комбинированная кожа — один из самых частых типов: Т-зона (лоб, нос, подбородок) жирная, щёки нормальные или сухие. Поэтому одно средство «для жирной» или «для сухой» кожи не подходит всему лицу.',
@@ -487,7 +487,7 @@ export const LANDINGS: Landing[] = [
     body: {
       uz: [
         'Centella asiatica (cica, «yoʻlbars oʻti») tarkibida madekassosid va azyatikozid kabi moddalar bor. Ular qizarish va tirnashni tinchlantirishga, terining himoya qatlamini tiklashga yordam beradi.',
-        'Centella sezgir, husnbuzarga moyil va kislota yoki retinoldan keyin «charchagan» teriga mos. Ampula, toner, krem va niqob shaklida uchraydi; Madagascar Centella liniyasi eng mashhurlaridan.',
+        'Centella sezgir, husnbuzarga moyil va kislota yoki retinoldan keyin «charchagan» teriga mos. Ampula, toner, krem va maska shaklida uchraydi; Madagascar Centella liniyasi eng mashhurlaridan.',
       ],
       ru: [
         'В центелле азиатской (cica, «тигровая трава») есть мадекассосид и азиатикозид. Они помогают успокоить покраснения и раздражение, восстановить защитный барьер кожи.',

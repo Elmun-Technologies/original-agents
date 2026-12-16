@@ -34,7 +34,7 @@ const CATS: [slug: string, uz: string, ru: string, types: string[], short: [stri
   ['spf', 'Quyoshdan himoya', 'Защита от солнца', ['SPF'], ['SPF', 'SPF']],
   ['krem', 'Kremlar', 'Кремы', ['Krem'], ['Kremlar', 'Кремы']],
   ['tozalash', 'Tozalovchilar', 'Очищение', ['Tozalovchi'], ['Tozalash', 'Очищение']],
-  ['niqoblar', 'Niqoblar', 'Маски', ['Niqob'], ['Niqoblar', 'Маски']],
+  ['niqoblar', 'Maskalar', 'Маски', ['Maska'], ['Maskalar', 'Маски']],
   ['toplamlar', 'Toʻplamlar', 'Наборы', ['Toʻplam'], ['Toʻplamlar', 'Наборы']],
 ]
 // concerns per sample product (from the design's picker mapping, p_main.py ndMap)
@@ -210,13 +210,27 @@ async function main() {
     await payload.updateGlobal({ slug: 'store', locale: 'ru', data: { loyalty: { ...st.loyalty, tiers: st.loyalty!.tiers!.map((t, i) => ({ ...t, name: T[i][1], perks: t.perks!.map((x, j) => ({ ...x, text: T[i][4][j][1] })) })) } } })
   }
 
+  // Korean brands with the largest search demand in Uzbekistan (docs/seo/keyword-planner-2026-12.md) that the sample
+  // catalog lacks. Created empty: products, prices and stock are added in the admin; until then the page is noindex.
+  const WANTED: [name: string, slug: string, short: string][] = [
+    ['Anua', 'anua', 'Heartleaf toner'], ['Medicube', 'medicube', 'Zero Pore, PDRN'],
+    ['Celimax', 'celimax', 'Noni ampula'], ['AXIS-Y', 'axis-y', 'Dogʻlar uchun serum'],
+  ]
+  for (const [name, slug, short] of WANTED) {
+    await one('brands', slug, async () => {
+      const b = await payload.create({ collection: 'brands', locale: 'uz', data: { name, slug, short, order: 10 } })
+      await payload.update({ collection: 'brands', id: b.id, locale: 'ru', data: { short: R(short), country: R('Janubiy Koreya') } })
+      return b
+    })
+  }
+
   // brands: taglines/short notes and covers from the design (Brands.html, Brand.html); Russian from the design dictionary
   const BR: Record<string, { tag?: string; short: string; cover?: string; order?: number }> = {
     skin1004: { tag: 'Sezgir teri uchun centella', short: 'Madagaskar centellasi', cover: 'p-centella-duo.jpg', order: 1 },
     'beauty-of-joseon': { tag: 'Jenshen va guruch', short: 'Jenshen, guruch', cover: 'p-boj-glow.jpg', order: 2 },
     mixsoon: { tag: 'Ferment essensiyalar', short: 'Ferment essensiya', cover: 'p-mixsoon.jpg', order: 3 },
     missha: { tag: 'Yengil SPF', short: 'SPF, BB krem', cover: 'spf-missha.jpg', order: 4 },
-    'cos-de-baha': { short: 'Arzon aktivlar' }, iunik: { short: 'Salyangoz, propolis' }, mediheal: { short: 'Matoli niqoblar' },
+    'cos-de-baha': { short: 'Arzon aktivlar' }, iunik: { short: 'Salyangoz, propolis' }, mediheal: { short: 'Matoli maskalar' },
     'round-lab': { short: 'Dokdo suvi' }, torriden: { short: 'DIVE-IN gialuron' },
   }
   for (const [slug, b] of Object.entries(BR)) {

@@ -66,7 +66,7 @@ export function Categories({ tr, L }: P) {
     
       <Link href={L("/katalog/niqoblar")} className="zoom" style={{flex: 'none', width: '128px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px', textDecoration: 'none', textAlign: 'center'}}>
         <span style={{width: '112px', height: '112px', borderRadius: '50%', overflow: 'hidden', background: '#F2D6D0', display: 'block'}}><img loading="lazy" decoding="async" className="ph" src="/img/sheet-mask.jpg" alt="" style={{objectPosition: '50% 70%'}} /></span>
-        <span style={{fontSize: '14px', fontWeight: '500'}}>{tr("Niqoblar")}</span>
+        <span style={{fontSize: '14px', fontWeight: '500'}}>{tr("Maskalar")}</span>
       </Link>
     
       <Link href={L("/katalog/toplamlar")} className="zoom" style={{flex: 'none', width: '128px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '10px', textDecoration: 'none', textAlign: 'center'}}>
